@@ -1,0 +1,106 @@
+@font-face {
+font-family: "Rubik";
+src: url("RubikGlitch-Regular.ttf");
+}
+
+body {
+background-color: black;
+color: white;
+font-family: Arial;
+margin: 0;
+}
+
+.header {
+background-color: #111;
+padding: 15px;
+text-align: center;
+font-size: 60px;
+border-bottom: 2px solid red;
+font-family: "Rubik";
+}
+
+.menu {
+background-color: #222;
+padding: 10px;
+text-align: center;
+}
+
+.menu a {
+color: white;
+margin: 10px;
+text-decoration: none;
+}
+
+.menu a:hover {
+color: red;
+}
+
+.search-box {
+text-align: center;
+margin: 20px;
+}
+
+.search-box input {
+width: 60%;
+padding: 10px;
+font-size: 16px;
+background-color: #222;
+color: white;
+border: none;
+outline: none;
+}
+
+#results {
+width: 60%;
+margin: auto;
+background-color: #222;
+display: none;
+border: 1px solid #333;
+}
+
+.result-item {
+display: block;
+padding: 10px;
+color: white;
+text-decoration: none;
+border-bottom: 1px solid #333;
+}
+
+.result-item:hover {
+background-color: #444;
+}
+
+.card {
+text-decoration: none;
+color: white;
+display: block;
+}
+
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.box {
+background-color: #333;
+margin: 20px;
+padding: 15px;
+transition: 0.2s;
+}
+
+.card:hover .box {
+background-color: #444;
+transform: scale(1.01);
+cursor: pointer;
+}
+
+.article {
+    margin: 20px;
+}
+.logp {
+    font-family: "LinkinPark";
+    size: 100vh;
+}
+
+
